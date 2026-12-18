@@ -324,8 +324,8 @@
     <p class="sub">A Broken Walking Stick. A Shaking Heart. And the Courage to Make Things Right.<br/><em>"Love, Loyalty and Family — We are ALWAYS Stronger, Together."</em></p>
     <div class="cta-row">
       <a class="btn btn-gold" href="https://buy.stripe.com/5kQ6oAgxJ7qPfBW6Gt08g0g">Buy Instant Digital Book ($9.99)</a>
-      <a class="btn btn-amber" href="https://buy.stripe.com/28E9AMa9l9yX4Xigh308g0h">Order Collector's Paperback ($16.99)</a>
-      <a class="btn btn-outline" href="https://buy.stripe.com/bJe6oA5T55iHgG02qd08g0i">Deluxe Hardcover + Apps Bundle ($24.99)</a>
+      <span class="btn btn-muted" style="opacity:.72; cursor:default;" title="Printed editions are being rebuilt at 300 DPI print quality before they go on sale">Printed Paperback — in production</span>
+      <span class="btn btn-muted" style="opacity:.72; cursor:default;" title="Printed editions are being rebuilt at 300 DPI print quality before they go on sale">Printed Hardcover — in production</span>
       <a class="btn btn-gold" href="#catalog">Browse All 12 Stories Catalog →</a>
     </div>
   </header>
@@ -363,7 +363,7 @@
           <div class="price">$16.99</div>
           <p>Full-color 8.5×11 glossy paperback shipped to your door, plus immediate access to the Digital Illustrated Storybook PDF.</p>
         </div>
-        <a class="btn btn-amber" style="text-align:center; margin-top:1.4rem;" href="https://buy.stripe.com/28E9AMa9l9yX4Xigh308g0h">Order Paperback — $16.99</a>
+        <span class="btn btn-muted" style="text-align:center; margin-top:1.4rem; opacity:.72; cursor:default;" title="Printed editions are being rebuilt at 300 DPI print quality before they go on sale">Printed Paperback — in production</span>
       </div>
 
       <div class="tier">
@@ -372,7 +372,7 @@
           <div class="price">$24.99</div>
           <p>Heirloom Hardcover Edition + Instant Digital PDF + Full Family Access to <strong>Jordan Pride Kids World</strong> & <strong>Stock Market Kids Safari</strong>.</p>
         </div>
-        <a class="btn btn-gold" style="text-align:center; margin-top:1.4rem;" href="https://buy.stripe.com/bJe6oA5T55iHgG02qd08g0i">Order Hardcover Bundle — $24.99</a>
+        <span class="btn btn-muted" style="text-align:center; margin-top:1.4rem; opacity:.72; cursor:default;" title="Printed editions are being rebuilt at 300 DPI print quality before they go on sale">Printed Hardcover — in production</span>
       </div>
     </section>
 
@@ -402,7 +402,7 @@
       </div>
       <div style="display:flex; gap:10px; flex-wrap:wrap;">
         <a id="bundle-checkout-btn" class="btn btn-primary" href="https://buy.stripe.com/3cIaEQftFeTh3TefcZ08g1m" target="_blank" rel="noopener">Checkout 3-Story Bundle ($39.99) →</a>
-        <a class="btn btn-ghost" href="https://buy.stripe.com/6oUcMYdlxbH5gG06Gt08g1n" target="_blank" rel="noopener">Get All 10+ Legacy Library ($79.99)</a>
+        <span class="btn btn-muted" style="opacity:.72; cursor:default;" title="The 10-story library unlocks as Volume 2 ships; only 5 stories exist today">Legacy Library (10 stories) — available as Volume 2 ships</span>
       </div>
     </div>
 
@@ -424,7 +424,7 @@
             <button type="button" class="bcard-btn preview-btn" data-book-id="book-01">📖 Read Full 32-Page Story</button>
             <button type="button" class="bcard-btn pri pick-toggle" data-book-id="book-01">+ Add to My Bundle</button>
             <a class="bcard-single-link" href="https://buy.stripe.com/28E6oA5T54eDcpK7Kx08g1l?client_reference_id=book-01" target="_blank" rel="noopener">Order In Your Cloned Voice ($19.99) →</a>
-            <a class="bcard-single-link" href="https://buy.stripe.com/bJe6oA5T55iHgG02qd08g0i" target="_blank" rel="noopener">Order Print Hardcover ($24.99) →</a>
+            <span class="bcard-badge" style="cursor:default;" title="Printed editions are being rebuilt at 300 DPI print quality before they go on sale">Printed Hardcover — in production</span>
           </div>
         </div>
       </article>
@@ -738,9 +738,9 @@
       btnEl.href = 'https://buy.stripe.com/3cIaEQftFeTh3TefcZ08g1m' + refParam;
     } else {
       headEl.textContent = 'Your Legacy Library Tray (' + ids.length + ' stories selected)';
-      subEl.textContent = '4+ stories selected — unlocked The Legacy Library ($79.99 for 10 stories + keepsake album, save $120).';
-      btnEl.textContent = 'Checkout Legacy Library ($79.99) →';
-      btnEl.href = 'https://buy.stripe.com/6oUcMYdlxbH5gG06Gt08g1n' + refParam;
+      subEl.textContent = '4+ stories selected. Only 5 illustrated stories exist today - pick 3 for the $39.99 3-Story Bundle; the 10-story Legacy Library unlocks as Volume 2 ships.';
+      btnEl.textContent = 'Checkout 3-Story Bundle ($39.99) →';
+      btnEl.href = 'https://buy.stripe.com/3cIaEQftFeTh3TefcZ08g1m' + refParam;
     }
   }
 
